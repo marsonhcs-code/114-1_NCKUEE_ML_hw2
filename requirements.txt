@@ -1,0 +1,8 @@
+#  torch 
+#  torchvision 
+
+opencv-python 
+pandas 
+segmentation-models-pytorch 
+matplotlib
+albumentations

@@ -2,10 +2,12 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+UAV_dataset/
 # C extensions
 *.so
-
+*.csv
+*.pth
+*.zip
 # Distribution / packaging
 .Python
 build/
